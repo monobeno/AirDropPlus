@@ -1,0 +1,14 @@
+# Linux（TUI）依赖。Windows 打包仍用 requirements.txt。
+# 系统包（不是 pip）：Wayland 剪贴板需要 wl-clipboard，X11 需要 xclip。
+
+flask>=3.0
+waitress>=3.0
+zeroconf>=0.148
+striprtf>=0.0.29
+psutil>=5.9
+pillow>=10.1
+jeepney>=0.8
+textual>=1.0
+# 托盘常驻（可选）：还需要系统 gi / AyatanaAppIndicator3，
+# 所以创建虚拟环境时用 --system-site-packages 才能用上托盘
+pystray>=0.19

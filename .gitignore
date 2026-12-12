@@ -1,0 +1,13 @@
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+/build/
+/dist/
+/installer/*
+!/installer/AirDropPlusInstaller.iss
+
+# Linux 分支
+.venv/
+*.log
